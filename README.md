@@ -102,4 +102,6 @@ The UI was first created with Lovable. The Python backend was added after the pa
 
 ## Paper
 
+DEEPAK VF, the owner of this repository, is the third author of the paper.
+
 K. R. Vaishak, S. Jagadeeswaran, D. V. Figie, and P. Selvam, "SimDNA: A Software-Based Simulation Framework for DNA Computing and Molecular Logic Systems," in *2026 2nd International Conference on Innovations in Mechanical, Robotics, Computing and Biomedical Engineering (ICIMRBE)*, Ernakulam, India, Aug 2026. IEEE. https://doi.org/10.1109/ICIMRBE70745.2026.11710003
